@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: api-server
-        image: wardviaene/k8s-demo-app:latest # Enterprise test API image
+        image: shekhargulati/todo-backend-express:latest
         env:
         - name: DB_HOST
           value: "database-service" # K8s DNS internal connection
